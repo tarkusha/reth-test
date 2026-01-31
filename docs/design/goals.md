@@ -50,7 +50,7 @@ Almost any given design choice or optimization for the client comes with its own
 
 We aim to facilitate the creation of community-developed configuration presets that are fit to various user profiles, e.g. archive node, RPC provider, MEV searcher, etc.
 
-**Extension to EVM-compatible L1s and L2s**
+**Extension to EVM-compatible L1s and L2s.**
 
 Another consequence of a configurable design is the ability to quickly extend the client to support other EVM-compatible L1s and L2s, enabling innovation while retaining performance.
 
